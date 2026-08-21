@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering AI</title>
+  
+  <!-- 1. Подключаем стили Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- 2. Подключаем React, ReactDOM и Babel -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen">
+
+  <div id="root"></div>
+
+  <!-- 3. Ваш код React с типом text/babel -->
+  <script type="text/babel">
+    const { useState } = React;
+
+    function App() {
+      return (
+        <div class="max-w-4xl mx-auto p-6 text-center">
+          <h1 class="text-3xl font-bold text-blue-400 mb-4">
+            Инженерный ИИ-Анализатор BOM
+          </h1>
+          <p class="text-slate-300">
+            Сайт успешно подключен и использует Tailwind CSS!
+          </p>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>
